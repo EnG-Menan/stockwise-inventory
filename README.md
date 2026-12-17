@@ -49,5 +49,10 @@ The same tests run automatically on GitHub Actions for every push and pull reque
 
 | Member | Main responsibilities |
 |---|---|
-| Member 1 | Requirements and design, AppSheet app, automation |
-| Member 2 | Introduction, testing, documentation |
+| Menna | Requirements and design, AppSheet app development, automation, GitHub and CI setup |
+| Yara | Introduction and problem definition, testing, documentation |
+| Shams | Evaluation, security and sustainability, report editing |
+
+
+| Yara | Introduction and problem definition, testing, documentation |
+| Shams | Evaluation, security and sustainability, report editing |
