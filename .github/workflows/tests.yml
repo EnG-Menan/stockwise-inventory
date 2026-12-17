@@ -1,0 +1,33 @@
+# Continuous Integration: runs automatically on every push and pull request
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run automated tests
+        run: pytest -v
+
+      - name: Run the analysis on the sample data
+        run: python analysis/inventory_analysis.py
+
+      - name: Save the charts and reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: inventory-report
+          path: output/
