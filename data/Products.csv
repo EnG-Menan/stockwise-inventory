@@ -1,0 +1,13 @@
+ProductID,ProductName,CategoryID,SupplierID,UnitPrice,MinLevel,Unit
+P001,Basmati Rice 5kg,C01,S01,3.9,10,Bag
+P002,Cooking Oil 1.8L,C01,S01,2.1,10,Bottle
+P003,Sugar 2kg,C01,S01,0.95,12,Bag
+P004,Wheat Flour 2kg,C01,S01,0.8,8,Bag
+P005,Mineral Water 1.5L x6,C02,S02,0.65,15,Pack
+P006,Orange Juice 1L,C02,S02,0.7,10,Carton
+P007,Arabic Coffee 250g,C02,S02,2.5,5,Pack
+P008,Fresh Milk 2L,C03,S03,1.1,12,Bottle
+P009,Laban 1L,C03,S03,0.45,12,Bottle
+P010,Cheddar Cheese 400g,C03,S03,1.8,6,Pack
+P011,Dishwashing Liquid 1L,C04,S04,0.9,6,Bottle
+P012,Shampoo 400ml,C05,S04,1.5,5,Bottle
